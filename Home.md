@@ -1,0 +1,23 @@
+CART315 Wiki - Angel CC
+# Prototype 03
+## Questions for Playtesters
+* What do you think is the (potential) game about? 
+* Did you find any objectives to complete?
+* What did you find the most confusing about the experience? 
+* Any favorite/least favorite moments?
+* Which mechanics would you suggest to make the game more dynamic/exciting?
+
+## *After the playtest* - Design Hypothesis 
+### Concept 
+This time around I wanted to experiment with more conventional game mechanics - timers, collisions, very explicit directions, etc. An experience for the user to apply themselves in a (fairly simple/silly) structure. As opposed to the previous prototype, this project starts with a concept but doesn't make its narrative the main focus of the user's experience, rather attempting to create a dynamic (yet uncomplicated) challenge for them.
+Currently, the prototype features the daily struggles of writers - writer's blocks, smothering readers. Of course, much more can be added, and the playtesting should give useful input on which features a player might have expected and didn't find, or additional mechanics to improve the overall experience.
+
+
+### Theories to test
+Through the prototype three main points need to be explored:
+1. What makes a pleasant challenge? Something stimulating yet not stressful?
+2. Playtesters' thoughts and comments on narrative-heavy games vs mechanic-focused projects developing light concepts.
+3. Trying to emotionally involve player - probably less feasible in the shorter/simpler format of a prototype.
+
+
+## Playtesting - Conclusions
