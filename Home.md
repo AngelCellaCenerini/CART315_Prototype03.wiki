@@ -17,7 +17,7 @@ Currently, the prototype features the daily struggles of writers - writer's bloc
 Through the prototype three main points need to be explored:
 1. What makes a pleasant challenge? Something stimulating yet not stressful?
 2. Playtesters' thoughts and comments on narrative-heavy games vs mechanic-focused projects developing light concepts.
-3. Trying to emotionally involve player - probably less feasible in the shorter/simpler format of a prototype.
+3. What makes a game with fairly conventional mechanics unique? The concept? UX? UI/graphics? Sounds? 
 
 
 ## Playtesting - Conclusions
