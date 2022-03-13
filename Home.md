@@ -5,7 +5,8 @@ CART315 Wiki - Angel CC
 * Did you find any objectives to complete?
 * What did you find the most confusing about the experience? 
 * Any favorite/least favorite moments?
-* Which mechanics would you suggest to make the game more dynamic/exciting?
+* How often were you hit/stuck by the "obstacles"? Did it ever get frustrating?
+* A timer could be an interesting feature to add to the project. What do you think? Which mechanics would you suggest to make the game more dynamic/exciting?
 
 ## *After the playtest* - Design Hypothesis 
 ### Concept 
