@@ -22,9 +22,10 @@ Through the prototype three main points need to be explored:
 
 
 ## Playtesting - Conclusions
-1. What makes a pleasant challenge? Something stimulating yet not stressful?
+1. Although this response varies from person to person, 
  
-2. Mechanic-focused projects developing light concepts are rather objectively easier and quicker to understand and enjoy for a greater scale of play-testers. Not because they lack plot or details, but these components 
+2. Mechanic-focused projects developing light concepts are, rather objectively, easier and quicker to understand and enjoy for a greater scale of play-testers. Not because they lack plot or details, but rather these components are developed within the game experience itself - i.e., there's no need for a 'cutscene' to portray narrative. In a way, it becomes more challenging to effectively convey context, yet much easier and generally agreeable for users. A challenge >:3
+
 3. Players find a sort of "comfort"(for lack of a better term) in conventional mechanics, although most play-testers were amused by a more 'randomized' prototype such as this one - some even suggesting creative ways to exaggerate it even further. However, specifically referring to spawning mechanics and enemies' behavior, randomization should be included more carefully, for some play-testers went through completely different experiences - some getting constantly hit and others not even once, for instance. 
 Aesthetics majorly impact the overall user experience - not primarily so, but surely in their subtle ways. The first two prototypes, for instance, received much more comments regarding their atmospheres (colors and lighting) - admittedly there were no major objectives nor mechanics to explore rip - whereas the last one lacked similar feedback. Although expected and overall positive, for it means the game was entertaining enough, I do want to boost the atmospheric factor for the itineration of this third prototype.
 Final note: no instructions whatsoever is neither edgy nor cool, and generally not a great idea, for it will confuse/frustrate most players. Just adding the little 'note' object in this prototype made a big difference - players knew what was going on and what the objective was, and the note format was different enough from the conventional list of commands that it didn't feel like it was disrupting the game experience.
